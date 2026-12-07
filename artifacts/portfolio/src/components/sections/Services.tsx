@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { Globe, Server, Paintbrush, Database, Gauge } from "lucide-react";
+import { Globe, Server, Paintbrush, Database, Gauge, Bot } from "lucide-react";
 import TiltCard from "@/components/ui/TiltCard";
 
 const services = [
@@ -15,8 +15,8 @@ const services = [
     icon: Server,
     title: "API & Backend Development",
     description:
-      "Robust REST and GraphQL APIs with Node.js, Express, or NestJS. Secure, scalable, and well-documented backend systems.",
-    tags: ["Node.js", "NestJS", "GraphQL"],
+      "REST APIs with Node.js, Express, or NestJS, secured with JWT, role-based access and rate limiting.",
+    tags: ["Node.js", "NestJS", "API Security"],
   },
   {
     icon: Paintbrush,
@@ -38,6 +38,13 @@ const services = [
     description:
       "Lighthouse audits, Core Web Vitals optimization, server-side rendering, and SEO best practices for maximum reach and speed.",
     tags: ["SSR", "Core Web Vitals", "SEO"],
+  },
+  {
+    icon: Bot,
+    title: "AI Agent Integration",
+    description:
+      "MCP servers that let AI agents such as Claude or Cursor use your application's data and actions through natural language.",
+    tags: ["MCP", "TypeScript", "AI Agents"],
   },
 ];
 

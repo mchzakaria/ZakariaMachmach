@@ -108,7 +108,7 @@ export const fallbackPortfolioData: PortfolioData = {
     role: "Full Stack Web Developer",
     links: [
       { href: "https://github.com/mchzakaria", icon: "Github", testId: "hero-link-github" },
-      { href: "https://www.linkedin.com/in/zakaria-machmach-094428225/", icon: "Linkedin", testId: "hero-link-linkedin" },
+      { href: "https://www.linkedin.com/in/zakariamachmach/", icon: "Linkedin", testId: "hero-link-linkedin" },
       { href: "mailto:zakariamachmach03@gmail.com", icon: "Mail", testId: "hero-link-email" },
     ],
     cv: "/cv.pdf",

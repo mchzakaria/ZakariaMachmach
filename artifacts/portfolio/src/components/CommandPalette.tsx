@@ -37,7 +37,7 @@ const sections: CommandItem[] = [
 const actions: CommandItem[] = [
   { id: "email", label: "Send Email", icon: Mail, description: "zakariamachmach03@gmail.com", type: "action", action: () => window.open("mailto:zakariamachmach03@gmail.com") },
   { id: "github", label: "Open GitHub", icon: Github, description: "github.com/mchzakaria", type: "action", action: () => window.open("https://github.com/mchzakaria", "_blank") },
-  { id: "linkedin", label: "Open LinkedIn", icon: Linkedin, description: "linkedin.com/in/zakariamachmach", type: "action", action: () => window.open("https://www.linkedin.com/in/zakaria-machmach-094428225/", "_blank") },
+  { id: "linkedin", label: "Open LinkedIn", icon: Linkedin, description: "linkedin.com/in/zakariamachmach", type: "action", action: () => window.open("https://www.linkedin.com/in/zakariamachmach/", "_blank") },
 ];
 
 export default function CommandPalette({ open, onClose }: { open: boolean; onClose: () => void }) {

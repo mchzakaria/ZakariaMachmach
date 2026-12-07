@@ -47,7 +47,7 @@ export default function About() {
   const { data = fallbackPortfolioData } = usePortfolioData();
 
   const snippets = useMemo<Record<FileId, CodeLine[]>>(() => {
-    const topSkills = data.categories.flatMap((cat) => cat.skills.map((skill) => skill.name)).slice(0, 8);
+    const topSkills = data.categories.flatMap((cat) => cat.skills.filter((skill) => skill.level >= 75).map((skill) => skill.name)).slice(0, 8);
     const featuredProjects = data.projects.slice(0, 4);
 
     return {

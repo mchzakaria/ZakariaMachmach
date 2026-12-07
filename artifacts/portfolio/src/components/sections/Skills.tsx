@@ -2,19 +2,21 @@ import { useRef, type ElementType } from "react";
 import { motion, useInView } from "framer-motion";
 import {
   SiReact, SiTypescript, SiTailwindcss, SiJavascript,
-  SiNodedotjs, SiExpress, SiPhp, SiSpring, SiSymfony,
+  SiNodedotjs, SiExpress, SiNextdotjs, SiNestjs, SiDjango,
   SiPostgresql, SiMongodb, SiMysql, SiRedis, SiSupabase,
   SiGit, SiDocker, SiDart, SiFlutter, SiGo,
+  SiGithubactions, SiNginx, SiGitlab, SiJsonwebtokens, SiModelcontextprotocol, SiPython,
 } from "react-icons/si";
-import { Globe, Code2 } from "lucide-react";
+import { Globe, Code2, ShieldCheck } from "lucide-react";
 import { fallbackPortfolioData, usePortfolioData, type SkillCategory } from "@/lib/portfolioData";
 
 const iconMap: Record<string, ElementType> = {
   SiReact, SiTypescript, SiTailwindcss, SiJavascript,
-  SiNodedotjs, SiExpress, SiPhp, SiSpring, SiSymfony,
+  SiNodedotjs, SiExpress, SiNextdotjs, SiNestjs, SiDjango,
   SiPostgresql, SiMongodb, SiMysql, SiRedis, SiSupabase,
   SiGit, SiDocker, SiDart, SiFlutter, SiGo,
-  Globe, Code2,
+  SiGithubactions, SiNginx, SiGitlab, SiJsonwebtokens, SiModelcontextprotocol, SiPython,
+  Globe, Code2, ShieldCheck,
 };
 
 function activityValue(level: number, index: number) {

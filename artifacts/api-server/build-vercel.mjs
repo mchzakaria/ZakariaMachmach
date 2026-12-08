@@ -54,7 +54,7 @@ globalThis.__dirname = __bannerPath.dirname(globalThis.__filename);
 
   // 2. Write the .vc-config.json configuration
   const vcConfig = {
-    runtime: "nodejs20.x",
+    runtime: "nodejs24.x",
     handler: "index.mjs",
     launcherType: "Nodejs",
     shouldAddHelpers: true
